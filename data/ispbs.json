@@ -12204,6 +12204,24 @@
     "fonte_dados": "PIX"
   },
   {
+    "ispb": "37374538",
+    "nome_completo": "SWILE IP LTDA.",
+    "nome_reduzido": "SWILE IP LTDA.",
+    "cnpj": "37374538000176",
+    "tipo_instituicao": "Instituição de Pagamento",
+    "autorizada_bcb": "Sim",
+    "participa_pix": "Sim",
+    "participa_str": "Não",
+    "status_operacional": "",
+    "data_inicio_operacao": "",
+    "acesso_principal": "",
+    "participa_compe": "",
+    "modalidade_pix": "Provedor de Conta Transacional",
+    "iniciacao_pagamento": "Etapa Homologatória",
+    "facilitador_saque": "",
+    "fonte_dados": "PIX"
+  },
+  {
     "ispb": "37395399",
     "nome_completo": "CCLA CENTRO BRASILEIRA LTDA.",
     "nome_reduzido": "CCLA CENTRO BRASILEIRA LTDA.",
@@ -15004,7 +15022,7 @@
     "participa_str": "Sim",
     "status_operacional": "Ativo",
     "data_inicio_operacao": "21/10/2025",
-    "acesso_principal": "RSFN",
+    "acesso_principal": "Internet",
     "participa_compe": "Não",
     "modalidade_pix": "",
     "iniciacao_pagamento": "Não",
