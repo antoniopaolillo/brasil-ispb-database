@@ -683,7 +683,7 @@
 37442605,COOP SICREDI GRANDES RIOS E BIOMAS,COOP SICREDI GRANDES RIOS E BIOMAS,37442605000142,Cooperativa de Crédito,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Não,nan,,,
 37470405,SMART SOLUTIONS GROUP INSTITUICAO DE PAGAMENTO LTDA,SMART SOLUTIONS GROUP IP LTDA,,Instituição Financeira,Sim,Não,Sim,Ativo,STR,,Não,Não,04/10/2024,RSFN,Não
 37511258,INOVANTI IP S.A.,INOVANTI IP S.A.,37511258000162,Instituição de Pagamento,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Não,Não,,,
-37526080,LEND SCD S.A.,LEND SCD S.A.,37526080000123,Sociedade de Crédito Direto,Sim,Sim,Sim,,PIX+STR,Provedor de Conta Transacional,Etapa Homologatória,nan,25/03/2021,RSFN,Não
+37526080,LEND SCD S.A.,LEND SCD S.A.,37526080000123,Sociedade de Crédito Direto,Sim,Sim,Sim,,PIX+STR,Provedor de Conta Transacional,Aguardando Início da Etapa de Operação Restrita,nan,25/03/2021,RSFN,Não
 37554441,COOP SICOOB UNI SUL MS,COOP SICOOB UNI SUL MS,37554441000145,Cooperativa de Crédito,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Não,nan,,,
 37555231,DM SOCIEDADE DE CRÉDITO DIRETO S.A.,DM,,Instituição Financeira,Sim,Não,Sim,Ativo,STR,,Não,Não,22/10/2021,RSFN,Não
 37631058,CCLA DE PALMEIRAS E REGIÃO,CCLA DE PALMEIRAS E REGIÃO,37631058000143,Cooperativa de Crédito,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Não,nan,,,
@@ -698,7 +698,7 @@
 38224857,DELFINANCE SCD S.A.,DELFINANCE SCD S.A.,38224857000168,Sociedade de Crédito Direto,Sim,Sim,Sim,,PIX+STR,Provedor de Conta Transacional,Não,Não,27/08/2021,RSFN,Sim
 38297374,NUVENDE,NUVENDE,38297374000193,Instituição de Pagamento não sujeita à autorização pelo BCB,Não,Sim,Não,,PIX,Provedor de Conta Transacional,Não,nan,,,
 38320462,V3 IP S.A.,V3 IP S.A.,38320462000169,Instituição de Pagamento,Sim,Sim,Sim,,PIX+STR,Provedor de Conta Transacional,Não,nan,16/07/2026,RSFN,Não
-38372267,MAREE IP LTDA.,MAREE IP LTDA.,38372267000182,Instituição de Pagamento,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Não,Não,,,
+38372267,MAREE IP LTDA.,MAREE IP LTDA.,38372267000182,Instituição de Pagamento,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Sim,Não,,,
 38486817,BANCO DE DESENVOLVIMENTO DE MINAS GERAIS S.A.-BDMG,BCO DES. DE MG S.A.,,Instituição Financeira,Sim,Não,Sim,Ativo,STR,,Não,Não,03/11/2026,RSFN,Não
 38588174,CC CREDICOPE,CC CREDICOPE,38588174000190,Cooperativa de Crédito,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Não,nan,,,
 38593706,MULTICRED SOCIEDADE DE CRÉDITO DIRETO S.A.,MULTICRED SCD S.A.,,Instituição Financeira,Sim,Não,Sim,Ativo,STR,,Não,Não,04/09/2023,Internet,Não
