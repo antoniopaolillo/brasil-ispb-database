@@ -5346,24 +5346,6 @@
     "fonte_dados": "PIX"
   },
   {
-    "ispb": "07136847",
-    "nome_completo": "HYPER WALLET IP LTDA",
-    "nome_reduzido": "HYPER WALLET IP LTDA",
-    "cnpj": "07136847000147",
-    "tipo_instituicao": "Instituição de Pagamento não sujeita à autorização pelo BCB",
-    "autorizada_bcb": "Não",
-    "participa_pix": "Sim",
-    "participa_str": "Não",
-    "status_operacional": "",
-    "data_inicio_operacao": "",
-    "acesso_principal": "",
-    "participa_compe": "",
-    "modalidade_pix": "Provedor de Conta Transacional",
-    "iniciacao_pagamento": "Não",
-    "facilitador_saque": "",
-    "fonte_dados": "PIX"
-  },
-  {
     "ispb": "07138049",
     "nome_completo": "PICPAY INVEST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA",
     "nome_reduzido": "PICPAY INVEST",
@@ -7237,8 +7219,8 @@
   },
   {
     "ispb": "11581339",
-    "nome_completo": "BMP SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E A EMPRESA DE PEQUENO PORTE LTDA.",
-    "nome_reduzido": "BMP SCMEPP LTDA",
+    "nome_completo": "BMP SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E A EMPRESA DE PEQUENO PORTE LTDA. - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+    "nome_reduzido": "BMP SCMEPP LTDA - EM LIQUIDAÇÃO EXTRAJUDICIAL",
     "cnpj": "",
     "tipo_instituicao": "Instituição Financeira",
     "autorizada_bcb": "Sim",
@@ -7399,8 +7381,8 @@
   },
   {
     "ispb": "12473687",
-    "nome_completo": "CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA",
-    "nome_reduzido": "CONTA PRONTA IP",
+    "nome_completo": "CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+    "nome_reduzido": "CONTA PRONTA IP - EM LIQUIDAÇÃO EXTRAJUDICIAL",
     "cnpj": "",
     "tipo_instituicao": "Instituição Financeira",
     "autorizada_bcb": "Sim",
@@ -11557,8 +11539,8 @@
   },
   {
     "ispb": "34337707",
-    "nome_completo": "BMP SOCIEDADE DE CRÉDITO DIRETO S.A",
-    "nome_reduzido": "BMP SCD S.A.",
+    "nome_completo": "BMP SOCIEDADE DE CRÉDITO DIRETO S.A - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+    "nome_reduzido": "BMP SCD S.A. - EM LIQUIDAÇÃO EXTRAJUDICIAL",
     "cnpj": "",
     "tipo_instituicao": "Instituição Financeira",
     "autorizada_bcb": "Sim",
