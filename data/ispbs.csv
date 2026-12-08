@@ -176,6 +176,7 @@
 03612764,COOP FRONTEIRAS,COOP FRONTEIRAS,03612764000126,Cooperativa de Crédito,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Não,nan,,,
 03620772,CCM DO CEARÁ - SICOOB CEARÁ,CCM DO CEARÁ - SICOOB CEARÁ,03620772000114,Cooperativa de Crédito,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Não,nan,,,
 03632872,SICOOB CREDISUL,SICOOB CREDISUL,03632872000160,Cooperativa de Crédito,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Não,nan,,,
+03635061,PROFITTO SCMEPP LTDA,PROFITTO SCMEPP LTDA,03635061000113,Sociedade de Crédito ao Microempreendedor,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Etapa Homologatória,nan,,,
 03645752,CC CREDISG,CC CREDISG,03645752000106,Cooperativa de Crédito,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Não,nan,,,
 03662047,COOP SICREDI MP,COOP SICREDI MP,03662047000109,Cooperativa de Crédito,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Não,nan,,,
 03674133,CECM EMP INST SF SÃO PAULO CAM,CECM EMP INST SF SÃO PAULO CAM,03674133000131,Cooperativa de Crédito,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Não,Não,,,
@@ -867,6 +868,7 @@
 59118133,BCO LUSO BRASILEIRO S.A.,BCO LUSO BRASILEIRO S.A.,59118133000100,Banco Múltiplo,Sim,Sim,Sim,,PIX+STR,Provedor de Conta Transacional,Não,Não,22/04/2002,RSFN,Sim
 59274605,BANCO GM S.A.,BCO GM S.A.,,Instituição Financeira,Sim,Não,Sim,Ativo,STR,,Não,Não,22/07/2020,RSFN,Não
 59285411,BANCO PAN,BANCO PAN,59285411000113,Banco Múltiplo,Sim,Sim,Sim,,PIX+STR,Provedor de Conta Transacional,Não,Não,22/04/2002,RSFN,Não
+59379565,"99PAY SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A.",99PAY SCFI,,Instituição Financeira,Sim,Não,Sim,Ativo,STR,,Não,Não,14/12/2026,Internet,Não
 59396084,BFC SCD S.A.,BFC SCD S.A.,59396084000177,Sociedade de Crédito Direto,Sim,Sim,Sim,,PIX+STR,Provedor de Conta Transacional,Não,Não,30/09/2025,RSFN,Não
 59588111,BCO VOTORANTIM S.A.,BCO VOTORANTIM S.A.,59588111000103,Banco Múltiplo,Sim,Sim,Sim,,PIX+STR,Provedor de Conta Transacional,Sim,Não,22/04/2002,RSFN,Não
 59869560,CC NOSSO - SICOOB NOSSO,CC NOSSO - SICOOB NOSSO,59869560000120,Cooperativa de Crédito,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Não,nan,,,
