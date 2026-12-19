@@ -1,9 +1,9 @@
 {
-  "last_update": "2026-12-18T17:26:08.051359",
+  "last_update": "2026-12-19T16:34:44.120707",
   "total_institutions": 1081,
   "sources": [
-    "STR",
     "PIX",
+    "STR",
     "PIX+STR"
   ],
   "update_script_version": "2.0",
