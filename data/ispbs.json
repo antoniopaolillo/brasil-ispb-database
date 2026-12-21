@@ -13627,21 +13627,21 @@
   },
   {
     "ispb": "43978697",
-    "nome_completo": "KIKAI SCD S.A.",
+    "nome_completo": "KIKAI SOCIEDADE DE CRÉDITO DIRETO S.A.",
     "nome_reduzido": "KIKAI SCD S.A.",
-    "cnpj": "43978697000182",
-    "tipo_instituicao": "Sociedade de Crédito Direto",
+    "cnpj": "",
+    "tipo_instituicao": "Instituição Financeira",
     "autorizada_bcb": "Sim",
-    "participa_pix": "Sim",
+    "participa_pix": "Não",
     "participa_str": "Sim",
-    "status_operacional": "",
+    "status_operacional": "Ativo",
     "data_inicio_operacao": "15/04/2025",
     "acesso_principal": "RSFN",
     "participa_compe": "Não",
-    "modalidade_pix": "Provedor de Conta Transacional",
+    "modalidade_pix": "",
     "iniciacao_pagamento": "Não",
     "facilitador_saque": "Não",
-    "fonte_dados": "PIX+STR"
+    "fonte_dados": "STR"
   },
   {
     "ispb": "44019481",
