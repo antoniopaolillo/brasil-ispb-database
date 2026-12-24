@@ -6553,8 +6553,8 @@
   },
   {
     "ispb": "09512542",
-    "nome_completo": "Codepe Corretora de Valores e Câmbio S.A.",
-    "nome_reduzido": "CODEPE CVC S.A.",
+    "nome_completo": "CODEPE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "nome_reduzido": "CODEPE CTVM S.A.",
     "cnpj": "",
     "tipo_instituicao": "Instituição Financeira",
     "autorizada_bcb": "Sim",
@@ -10260,24 +10260,6 @@
     "fonte_dados": "PIX"
   },
   {
-    "ispb": "29477089",
-    "nome_completo": "ONLY UP",
-    "nome_reduzido": "ONLY UP",
-    "cnpj": "29477089000163",
-    "tipo_instituicao": "Instituição de Pagamento não sujeita à autorização pelo BCB",
-    "autorizada_bcb": "Não",
-    "participa_pix": "Sim",
-    "participa_str": "Não",
-    "status_operacional": "",
-    "data_inicio_operacao": "",
-    "acesso_principal": "",
-    "participa_compe": "",
-    "modalidade_pix": "Provedor de Conta Transacional",
-    "iniciacao_pagamento": "Não",
-    "facilitador_saque": "",
-    "fonte_dados": "PIX"
-  },
-  {
     "ispb": "29759316",
     "nome_completo": "SERVNET IP LTDA",
     "nome_reduzido": "SERVNET IP LTDA",
@@ -12474,24 +12456,6 @@
     "fonte_dados": "PIX"
   },
   {
-    "ispb": "37839059",
-    "nome_completo": "OWEM PAY",
-    "nome_reduzido": "OWEM PAY",
-    "cnpj": "37839059000188",
-    "tipo_instituicao": "Instituição de Pagamento não sujeita à autorização pelo BCB",
-    "autorizada_bcb": "Não",
-    "participa_pix": "Sim",
-    "participa_str": "Não",
-    "status_operacional": "",
-    "data_inicio_operacao": "",
-    "acesso_principal": "",
-    "participa_compe": "",
-    "modalidade_pix": "Provedor de Conta Transacional",
-    "iniciacao_pagamento": "Não",
-    "facilitador_saque": "",
-    "fonte_dados": "PIX"
-  },
-  {
     "ispb": "37880206",
     "nome_completo": "CORA SCFI",
     "nome_reduzido": "CORA SCFI",
@@ -13012,24 +12976,6 @@
     "iniciacao_pagamento": "Não",
     "facilitador_saque": "Não",
     "fonte_dados": "PIX+STR"
-  },
-  {
-    "ispb": "40557732",
-    "nome_completo": "BNS CAPITAL PAGAMENTOS LTDA",
-    "nome_reduzido": "BNS CAPITAL PAGAMENTOS LTDA",
-    "cnpj": "40557732000100",
-    "tipo_instituicao": "Instituição de Pagamento não sujeita à autorização pelo BCB",
-    "autorizada_bcb": "Não",
-    "participa_pix": "Sim",
-    "participa_str": "Não",
-    "status_operacional": "",
-    "data_inicio_operacao": "",
-    "acesso_principal": "",
-    "participa_compe": "",
-    "modalidade_pix": "Provedor de Conta Transacional",
-    "iniciacao_pagamento": "Não",
-    "facilitador_saque": "",
-    "fonte_dados": "PIX"
   },
   {
     "ispb": "40571694",
@@ -14290,24 +14236,6 @@
     "iniciacao_pagamento": "Não",
     "facilitador_saque": "Não",
     "fonte_dados": "PIX+STR"
-  },
-  {
-    "ispb": "47593544",
-    "nome_completo": "RED SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "nome_reduzido": "RED SCD S.A.",
-    "cnpj": "",
-    "tipo_instituicao": "Instituição Financeira",
-    "autorizada_bcb": "Sim",
-    "participa_pix": "Não",
-    "participa_str": "Sim",
-    "status_operacional": "Ativo",
-    "data_inicio_operacao": "27/03/2023",
-    "acesso_principal": "RSFN",
-    "participa_compe": "Não",
-    "modalidade_pix": "",
-    "iniciacao_pagamento": "Não",
-    "facilitador_saque": "Não",
-    "fonte_dados": "STR"
   },
   {
     "ispb": "47873449",
