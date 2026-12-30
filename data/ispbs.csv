@@ -335,7 +335,7 @@
 08055016,COOP CRESOL INTERAÇÃO,COOP CRESOL INTERAÇÃO,08055016000103,Cooperativa de Crédito,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Não,nan,,,
 08071414,CECM SICOOB COOPERAC,CECM SICOOB COOPERAC,08071414000113,Cooperativa de Crédito,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Não,nan,,,
 08075352,COOP TRANSPOCRED,COOP TRANSPOCRED,08075352000118,Cooperativa de Crédito,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Não,nan,,,
-08240446,CCR DE IBIAM,CCR DE IBIAM,08240446000103,Cooperativa de Crédito,Sim,Sim,Sim,,PIX+STR,Provedor de Conta Transacional,Sim,Sim,10/07/2020,Internet,Não
+08240446,COOPERATIVA DE CREDITO RURAL DE IBIAM - SULCREDI/IBIAM,CCR DE IBIAM,,Instituição Financeira,Sim,Não,Sim,Ativo,STR,,Não,Não,10/07/2020,Internet,Não
 08253539,COOP SULCREDI AMPLEA,COOP SULCREDI AMPLEA,08253539000164,Cooperativa de Crédito,Sim,Sim,Sim,,PIX+STR,Provedor de Conta Transacional,Não,Não,24/04/2018,RSFN,Não
 08357240,BCO CSF S.A.,BCO CSF S.A.,08357240000150,Banco Múltiplo,Sim,Sim,Sim,,PIX+STR,Provedor de Conta Transacional,Não,Não,25/05/2020,RSFN,Não
 08422119,BULLLA IP S.A.,BULLLA IP S.A.,08422119000164,Instituição de Pagamento,Sim,Sim,Não,,PIX,Provedor de Conta Transacional,Não,Não,,,
